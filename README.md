@@ -29,11 +29,11 @@ Semantic + multimodal recommendation over a 9,837-film TMDB catalog: transformer
 | --- | --- |
 | [Arenix](https://github.com/Mark007-R/Arenix) | Real-time 3D multiplayer social-deduction game where people and AI contestants share an island and vote out the impostor; the AI players only say what they saw, and 309 tests cover it ([play now](https://arenix-40v9.onrender.com)) |
 | [AI-Personal-Finance-Manager](https://github.com/Mark007-R/AI-Personal-Finance-Manager) | Scans receipts, categorises spending, flags anomalies and recurring charges, and forecasts cash flow — each part benchmarked against a frontier LLM ([live app](https://iambatman07-ai-personal-finance-manager.hf.space)) |
-| [Diagram-Structure-Extractor](https://github.com/Mark007-R/Diagram-Structure-Extractor) | Turns architecture-diagram images into schema-valid JSON — every component, arrow, icon, and relationship, strict-parseable on 15 of 15 benchmark diagrams ([demo](https://iambatman07-diagram-structure-extractor.hf.space)) |
+| [Diagram-Structure-Extractor](https://github.com/Mark007-R/Diagram-Structure-Extractor) | Turns architecture-diagram images into schema-valid JSON — every component, arrow, icon, and relationship, strict-parseable on 15 of 15 benchmark diagrams |
 | [Restaurant-Intelligence-Platform](https://github.com/Mark007-R/Restaurant-Intelligence-Platform) | Sentiment, complaint classification, and RAG chat over customer reviews — fake-ML components replaced with measured champions behind FastAPI + Redis + Docker |
 | [AI-Data-Analyst](https://github.com/Mark007-R/AI-Data-Analyst) | Upload a CSV/XLSX and get auto charts, a written summary, and a chatbot that answers with real SQL through a custom MCP server — FastAPI + DuckDB + ECharts |
 | [Document-QA-RAG](https://github.com/Mark007-R/Document-QA-RAG) | Production-ready RAG for PDF Q&A — Flask, FAISS, LangChain, Groq gpt-oss-120b |
-| [Stock-Price-Forecaster](https://github.com/Mark007-R/Stock-Price-Forecaster) | LSTM stock prediction with honest walk-forward evaluation, live news, and sentiment analysis ([demo](https://iambatman07-stock-price-forecaster.hf.space)) |
+| [Stock-Price-Forecaster](https://github.com/Mark007-R/Stock-Price-Forecaster) | LSTM stock prediction with honest walk-forward evaluation, live news, and sentiment analysis |
 
 All repositories: [github.com/Mark007-R](https://github.com/Mark007-R?tab=repositories)
 
