@@ -4,6 +4,8 @@ AI Engineer @ ComplAIBridge. I build multi-agent systems, MCP tooling, RAG pipel
 
 [LinkedIn](https://www.linkedin.com/in/markrodrigues07) · [Portfolio](https://mark007-r.github.io) · [Kaggle](https://kaggle.com/markoliverrodrigues) · [LeetCode](https://leetcode.com/Mark_Rodrigues) · markrodrigues2689@gmail.com
 
+**398** pull requests merged · **28** public repositories · **6,200+** PyPI downloads of easy-mcp-kit
+
 ## Open-source library
 
 **[Easy-MCP](https://github.com/Mark007-R/Easy-MCP)** · `pip install easy-mcp-kit` · [PyPI](https://pypi.org/project/easy-mcp-kit/)
